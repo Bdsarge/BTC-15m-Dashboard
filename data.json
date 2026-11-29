@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T17:49:04.989906+00:00",
+  "updated_at": "2026-11-29T18:28:31.155953+00:00",
   "metrics": {
-    "settled_contracts": 208,
+    "settled_contracts": 209,
     "paper_predictions": 116,
     "wins": 41,
     "win_rate": 0.3534,
@@ -20,7 +20,7 @@
       "net_pnl_coverage": 0
     },
     "heuristic-v2": {
-      "settled_contracts": 171,
+      "settled_contracts": 172,
       "paper_predictions": 84,
       "wins": 29,
       "win_rate": 0.3452,
@@ -734,11 +734,11 @@
       "direction": "NO TRADE",
       "probability": 0.4784773421089387,
       "cost": null,
-      "result": null,
-      "pnl": null,
+      "result": "yes",
+      "pnl": 0.0,
       "model_version": "heuristic-v2",
       "fee_estimate": null,
-      "net_pnl": null,
+      "net_pnl": 0.0,
       "minutes_remaining": 10.925
     },
     {
