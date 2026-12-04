@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T14:10:06.783638+00:00",
+  "updated_at": "2026-12-04T15:15:42.408351+00:00",
   "metrics": {
-    "settled_contracts": 268,
+    "settled_contracts": 269,
     "paper_predictions": 147,
     "wins": 53,
     "win_rate": 0.3605,
@@ -20,7 +20,7 @@
       "net_pnl_coverage": 0
     },
     "heuristic-v2": {
-      "settled_contracts": 231,
+      "settled_contracts": 232,
       "paper_predictions": 115,
       "wins": 41,
       "win_rate": 0.3565,
@@ -915,16 +915,29 @@
   ],
   "predictions": [
     {
-      "created_at": "2026-12-04T14:10:06.657532+00:00",
-      "ticker": "KXBTC15M-26DEC040915-15",
+      "created_at": "2026-12-04T15:15:42.305319+00:00",
+      "ticker": "KXBTC15M-26DEC041030-30",
       "direction": "NO TRADE",
-      "probability": 0.8030336708433174,
+      "probability": 0.27236042741681876,
       "cost": null,
       "result": null,
       "pnl": null,
       "model_version": "heuristic-v2",
       "fee_estimate": null,
       "net_pnl": null,
+      "minutes_remaining": 14.302
+    },
+    {
+      "created_at": "2026-12-04T14:10:06.657532+00:00",
+      "ticker": "KXBTC15M-26DEC040915-15",
+      "direction": "NO TRADE",
+      "probability": 0.8030336708433174,
+      "cost": null,
+      "result": "yes",
+      "pnl": 0.0,
+      "model_version": "heuristic-v2",
+      "fee_estimate": null,
+      "net_pnl": 0.0,
       "minutes_remaining": 4.894
     },
     {
@@ -2200,19 +2213,6 @@
       "fee_estimate": null,
       "net_pnl": 0.0,
       "minutes_remaining": 5.936
-    },
-    {
-      "created_at": "2026-11-28T03:37:48.458989+00:00",
-      "ticker": "KXBTC15M-26NOV272245-45",
-      "direction": "NO TRADE",
-      "probability": 0.8966245135142059,
-      "cost": null,
-      "result": "yes",
-      "pnl": 0.0,
-      "model_version": "heuristic-v2",
-      "fee_estimate": null,
-      "net_pnl": 0.0,
-      "minutes_remaining": 7.2
     }
   ]
 }
